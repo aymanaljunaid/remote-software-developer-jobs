@@ -2,7 +2,7 @@
 
 150 remote jobs for developers and AI engineers. Updated daily by [ApplyRemote](https://applyremote.co/?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs).
 
-**Last updated:** 14 December 2026
+**Last updated:** 15 December 2026
 
 ## How it works
 
@@ -24,18 +24,29 @@ You don't need an account to read a job or apply.
 ## Categories
 
 - [AI and machine learning](#ai-and-machine-learning) (30)
-- [Data engineering and data science](#data-engineering-and-data-science) (29)
+- [Data engineering and data science](#data-engineering-and-data-science) (27)
 - [DevOps, cloud and security](#devops-cloud-and-security) (30)
 - [Mobile](#mobile) (2)
-- [Frontend](#frontend) (3)
-- [Full stack](#full-stack) (11)
-- [Backend](#backend) (16)
-- [Software engineering](#software-engineering) (29)
+- [Frontend](#frontend) (5)
+- [Full stack](#full-stack) (14)
+- [Backend](#backend) (12)
+- [Software engineering](#software-engineering) (30)
 
 ## AI and machine learning
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
+| [Staff Software Engineer, AI-Native Systems](https://applyremote.co/jobs/staff-software-engineer-ai-native-systems-wheel-cmwkek6jb06m8wh8f7vebut2j?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Wheel | USA | 14 Dec |
+| [Engineering - Internal AI Transformation](https://applyremote.co/jobs/engineering-internal-ai-transformation-elevenlabs-cmxnz7fu10jaii8g1etb6rgr8?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | ElevenLabs | United Kingdom | 14 Dec |
+| [Product Manager - AI and Data Innovation](https://applyremote.co/jobs/product-manager-ai-and-data-innovation-bluesight-cmxnujtzv0i2qi8g1jz4mp211?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Bluesight | United States - Remote | 14 Dec |
+| [AI Content Engineer](https://applyremote.co/jobs/ai-content-engineer-latamcent-cmxnp789v0fpzi8g12vxmrrjx?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | LatamCent | Argentina | 14 Dec |
+| [AI Content Creator & Production Specialist](https://applyremote.co/jobs/ai-content-creator-production-specialist-jobgether-cmxnpkn320fski8g16fwm0y60?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobgether | Netherlands | 14 Dec |
+| [AI-Native Executive Assistant](https://applyremote.co/jobs/ai-native-executive-assistant-jobgether-cmxnpkn330fswi8g1ptmg2nty?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobgether | Netherlands | 14 Dec |
+| [SAP BAIP / Business AI Platform - Forward Deployed Engineer](https://applyremote.co/jobs/sap-baip-business-ai-platform-forward-deployed-engineer-jobgether-cmxnpkn4e0g9mi8g14ukjn59s?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobgether | US | 14 Dec |
+| [Applied AI Engineer](https://applyremote.co/jobs/applied-ai-engineer-block-labs-cmxnhp32j0et2i8g1be75ykur?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Block Labs | Portugal | 14 Dec |
+| [\[ISO\] Senior Back-end Software Engineer (.NET + AI)](https://applyremote.co/jobs/iso-senior-back-end-software-engineer-net-ai-software-mind-cmxnxg5yw0j2di8g1irwe6iun?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Software Mind | Kraków, Lesser Poland Voivodeship, Poland | 14 Dec |
+| [\[ISO\] Senior Software Engineer with AI experience (.NET+ React)](https://applyremote.co/jobs/iso-senior-software-engineer-with-ai-experience-net-react-software-mind-cmxnxg5yw0j2fi8g1mq2b1l0q?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Software Mind | Kraków, Lesser Poland Voivodeship, Poland | 14 Dec |
+| [Content and AI Builder](https://applyremote.co/jobs/content-and-ai-builder-singular-cmxn572dq0dcti8g1xj3jtjto?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Singular | Bangalore | 13 Dec |
 | [Machine Learning Engineer L3](https://applyremote.co/jobs/machine-learning-engineer-l3-twilio-cmxl3yhw603ml6wg19nr584l6?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Twilio | US | 12 Dec |
 | [Machine Learning Engineer L2](https://applyremote.co/jobs/machine-learning-engineer-l2-twilio-cmxl3yhw603mk6wg1zkezw9vt?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Twilio | US | 12 Dec |
 | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://applyremote.co/jobs/smb-hiring-managers-evaluating-ai-agents-for-junior-roles-terac-cmxk6f9120o2pjig1aylncs3d?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Terac | United States | 12 Dec |
@@ -55,22 +66,14 @@ You don't need an account to read a job or apply.
 | [Senior Software Engineer, AI Foundations - Agent Optimization](https://applyremote.co/jobs/senior-software-engineer-ai-foundations-agent-optimization-temporal-cmxjjxi5i0m66jig1uf1wfqid?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Temporal | United States (Remote) | 11 Dec |
 | [FDE & AI Platform Engineering Manager, Corp IT](https://applyremote.co/jobs/fde-ai-platform-engineering-manager-corp-it-dropbox-cmxjpy8kb0mqrjig1fbe1g8oa?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Dropbox | Mexico | 11 Dec |
 | [Staff Machine Learning Engineer, Ads Measurement](https://applyremote.co/jobs/staff-machine-learning-engineer-ads-measurement-reddit-cmxjsg8ow0n2ajig1vay5sn0k?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Reddit | United States | 11 Dec |
-| [Head of Data & AI](https://applyremote.co/jobs/head-of-data-ai-justmarkets-cmxmnbwpx067wi8g1t4td1i69?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | JustMarkets | Not stated | 11 Dec |
-| [Senior AI Engineer](https://applyremote.co/jobs/senior-ai-engineer-thoughtworks-cmxk6f9120o2rjig1wsv6shsv?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Thoughtworks | Singapore | 11 Dec |
-| [Java Full-Stack Engineer (Applied AI/ML)](https://applyremote.co/jobs/java-full-stack-engineer-applied-ai-ml-latamcent-cmxm66klo02k7i8g1mj12hg14?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | LatamCent | Brazil | 11 Dec |
-| [Czech Speakers Needed to Help Train AI Agents on Tasks](https://applyremote.co/jobs/czech-speakers-needed-to-help-train-ai-agents-on-tasks-lifted-an-upwork-company-cmxjemd810l9jjig13ahc296e?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Lifted (an Upwork Company) | Prague, Prague, Czechia | 11 Dec |
-| [Croatian Speakers Needed to Help Train AI Agents on Tasks](https://applyremote.co/jobs/croatian-speakers-needed-to-help-train-ai-agents-on-tasks-lifted-an-upwork-compa-cmxjemd810l9kjig1n59haofw?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Lifted (an Upwork Company) | Zagreb, Croatia | 11 Dec |
-| [Fuse - AI Engineer, People Operations](https://applyremote.co/jobs/fuse-ai-engineer-people-operations-silver-dev-cmxmdonoe04pui8g1de7j5o82?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Silver.dev | Not stated | 11 Dec |
-| [Business Professional - Enterprise AI Agent Testing](https://applyremote.co/jobs/business-professional-enterprise-ai-agent-testing-jobgether-cmxiz5tvd0i7tjig1e7c970z1?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobgether | US | 11 Dec |
-| [\[ISO\] Senior Front-end Software Engineer with AI experience (React)](https://applyremote.co/jobs/iso-senior-front-end-software-engineer-with-ai-experience-react-software-mind-cmxjm2wws0mgrjig1i7ey8qon?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Software Mind | Kraków, Lesser Poland Voivodeship, Poland | 11 Dec |
-| [SEO & AI Search Specialist](https://applyremote.co/jobs/seo-ai-search-specialist-saas-group-cmxj5y66l0k8kjig1m638zeyy?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | saas.group | Europe | 11 Dec |
-| [Specjalista/tka ds. AI](https://applyremote.co/jobs/specjalista-tka-ds-ai-eurofins-cmxj9kkf60koijig1kq2mdbv6?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Eurofins | Katowice, Silesian Voivodeship, Poland | 11 Dec |
-| [Senior Staff Application Security Engineer, AI Security](https://applyremote.co/jobs/senior-staff-application-security-engineer-ai-security-sentinelone-cmxmfub3b0548i8g1ye2jybra?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | SentinelOne | United States | 11 Dec |
 
 ## Data engineering and data science
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
+| [Director, Real World Evidence (RWE) Data Science](https://applyremote.co/jobs/director-real-world-evidence-rwe-data-science-kailera-therapeutics-inc-cmxo1ccpc0jl7i8g1sjd08m30?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Kailera Therapeutics, Inc. | US-Remote | 14 Dec |
+| [\#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)](https://applyremote.co/jobs/144704-mid-senior-data-engineer-snowflake-aws-and-python-emea-hours-lifted-an-up-cmxnshhvf0hdhi8g108ndf83e?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Lifted (an Upwork Company) | Cape Town, WC, South Africa | 14 Dec |
+| [Data Scientist](https://applyremote.co/jobs/data-scientist-clera-cmxl8a1hx042f6wg1n10axz1w?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Clera | New York | 12 Dec |
 | [Copy of Copy of Copy of Analytics Engineer](https://applyremote.co/jobs/copy-of-copy-of-copy-of-analytics-engineer-jobs-for-humanity-cmxkb4rzh00qi6wg1rpx4tutu?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobs For Humanity | Toronto, ON, Canada | 11 Dec |
 | [Copy of Copy of Analytics Engineer](https://applyremote.co/jobs/copy-of-copy-of-analytics-engineer-jobs-for-humanity-cmxkb4rzh00qj6wg1lxi0kl96?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobs For Humanity | New York, NY, United States | 11 Dec |
 | [Copy of Analytics Engineer](https://applyremote.co/jobs/copy-of-analytics-engineer-jobs-for-humanity-cmxkb4rzh00qk6wg1ltdqqwjp?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobs For Humanity | Los Angeles, CA, United States | 11 Dec |
@@ -83,7 +86,7 @@ You don't need an account to read a job or apply.
 | [Staff Data Scientist](https://applyremote.co/jobs/staff-data-scientist-surveymonkey-cmxjovwuh0mo6jig1co5o62sb?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | SurveyMonkey | San Mateo | 11 Dec |
 | [Engineering Manager, Data Platform](https://applyremote.co/jobs/engineering-manager-data-platform-trm-labs-cmxjovwui0moljig1lbe2nq68?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | TRM Labs | North America | 11 Dec |
 | [Senior Manager, Data Engineering](https://applyremote.co/jobs/senior-manager-data-engineering-kipp-cmxm1xqqi00d3i8g1py05mo4f?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | KIPP | N/A, N/A, United States | 11 Dec |
-| [Data Scientist \| Shop](https://applyremote.co/jobs/data-scientist-shop-addi-cmxlw6ihl000u8sg1m5344e32?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Addi | LatAm | 11 Dec |
+| [Data Scientist \| Marketplace](https://applyremote.co/jobs/data-scientist-marketplace-addi-cmxlw6ihl000u8sg1m5344e32?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Addi | LatAm | 11 Dec |
 | [Sr. Analytics Engineer - R&D](https://applyremote.co/jobs/sr-analytics-engineer-r-d-fivetran-cmxjpy8kb0mqvjig17kh8ghsl?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Fivetran | PHL | 11 Dec |
 | [Senior Engineering Manager, Data Engineering](https://applyremote.co/jobs/senior-engineering-manager-data-engineering-omada-health-cmxj3fvmg0jhrjig1zp4j0xdd?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Omada Health | USA | 10 Dec |
 | [Sr Data Scientist](https://applyremote.co/jobs/sr-data-scientist-dataiku-cmxily0bu0d3bjig1ja76ufzm?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Dataiku | United States | 10 Dec |
@@ -95,16 +98,18 @@ You don't need an account to read a job or apply.
 | [Product Data Scientist](https://applyremote.co/jobs/product-data-scientist-neara-cmxm8ok57039oi8g1vy92hkui?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Neara | Australia Remote | 10 Dec |
 | [Staff Software Engineer - Data Platform & Entity Resolution](https://applyremote.co/jobs/staff-software-engineer-data-platform-entity-resolution-6sense-cmxhkf87q005zc2g1ub424ljv?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | 6sense | United States | 10 Dec |
 | [Staff Software Engineer, Data Platform](https://applyremote.co/jobs/staff-software-engineer-data-platform-coinbase-cmxh7xf870m2qyxg1lhhz5pds?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Coinbase | USA | 9 Dec |
-| [Especialista de Data Science](https://applyremote.co/jobs/especialista-de-data-science-flash-cmxmqj9020959i8g13d6rg2tv?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Flash | Remoto | 9 Dec |
-| [Manager, Data Engineering](https://applyremote.co/jobs/manager-data-engineering-bridgeway-benefit-technologies-cmxm3brha00lni8g1ve28lirm?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Bridgeway Benefit Technologies | Not stated | 9 Dec |
-| [Founding Data & Analytics Engineer](https://applyremote.co/jobs/founding-data-analytics-engineer-aboon-cmxlw6ihk000b8sg12vrku8gh?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Aboon | United States | 9 Dec |
-| [Data Science Intern](https://applyremote.co/jobs/data-science-intern-bayesian-health-cmxi5uqe909jijig1xvxh3q57?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Bayesian Health | Not stated | 9 Dec |
-| [Senior Data Platform Engineer](https://applyremote.co/jobs/senior-data-platform-engineer-red-cell-partners-cmxmscjqs0bv5i8g1xuymp2fl?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Red Cell Partners | USA | 9 Dec |
 
 ## DevOps, cloud and security
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
+| [Senior Security Operations Engineer](https://applyremote.co/jobs/senior-security-operations-engineer-cohere-cmxnz7fu10jali8g1flogjnxl?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Cohere | United States | 14 Dec |
+| [Senior Network Security Engineer](https://applyremote.co/jobs/senior-network-security-engineer-onebrief-cmxo47hdu0l7xi8g1k9rxibj6?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Onebrief | United States \| Remote | 14 Dec |
+| [Associate Platform Engineer](https://applyremote.co/jobs/associate-platform-engineer-bridgeway-benefit-technologies-cmxnwcff60ieyi8g1uuvjf7wy?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Bridgeway Benefit Technologies | Not stated | 14 Dec |
+| [Senior Security Engineer, Incident Response](https://applyremote.co/jobs/senior-security-engineer-incident-response-hackerone-cmxo1p75w0jmhi8g1ioauw356?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | HackerOne | United States - Remote | 14 Dec |
+| [Enterprise Security Engineer](https://applyremote.co/jobs/enterprise-security-engineer-trm-labs-cmxo1p75w0jmpi8g1pq6yco0p?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | TRM Labs | United States | 14 Dec |
+| [Senior Azure Cloud Architect](https://applyremote.co/jobs/senior-azure-cloud-architect-sgs-cmxnxg5yw0j28i8g1pq0dy71l?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | SGS | Sofia, Sofia City Province, Bulgaria | 14 Dec |
+| [Senior Site Reliability Engineer](https://applyremote.co/jobs/senior-site-reliability-engineer-ping-identity-cmxmzu2vp0cp8i8g1ozi2qc1n?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Ping Identity | UK | 13 Dec |
 | [Senior Kubernetes Software Engineer](https://applyremote.co/jobs/senior-kubernetes-software-engineer-mirantis-cmxmjlwaw05ssi8g1yf50f7f5?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Mirantis | Prague, Prague, Czechia | 13 Dec |
 | [Sr Staff Site Reliability Engineer](https://applyremote.co/jobs/sr-staff-site-reliability-engineer-archer-cmxm3brh700k2i8g1qznbppa6?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Archer | Not stated | 12 Dec |
 | [Senior Software Engineer, Security](https://applyremote.co/jobs/senior-software-engineer-security-true-talent-solutions-partners-cmxlfqnt504ll6wg1rmnk38hc?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | True Talent Solutions Partners | Not stated | 12 Dec |
@@ -123,18 +128,11 @@ You don't need an account to read a job or apply.
 | [Senior Site Reliability Engineer - Public Cloud](https://applyremote.co/jobs/senior-site-reliability-engineer-public-cloud-canonical-cmxjpy8ka0mq9jig1f69reqpp?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Canonical | Home Based, Americas; Home based, EMEA | 11 Dec |
 | [Cloud Software Engineer (Elixir) - Tieto Tech Consulting (m/f/d)](https://applyremote.co/jobs/cloud-software-engineer-elixir-tieto-tech-consulting-m-f-d-tieto-cmxm9iw4a03kai8g1hx535bur?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Tieto | Lviv, Lviv Oblast, Ukraine | 11 Dec |
 | [Lead Engineer, Security](https://applyremote.co/jobs/lead-engineer-security-taptapsend-cmxjcdbyq0kzrjig10sv3qcy1?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Taptapsend | New York | 11 Dec |
-| [Lead Cloud Infrastructure Architect](https://applyremote.co/jobs/lead-cloud-infrastructure-architect-jobgether-cmxiz5tvl0ic1jig1vdzpbs4c?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobgether | US | 11 Dec |
 | [Senior DevOps Engineer](https://applyremote.co/jobs/senior-devops-engineer-provectus-cmxjthys40n53jig1rwuov4qo?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Provectus | Yerevan | 11 Dec |
 | [Senior Security Operations Engineer](https://applyremote.co/jobs/senior-security-operations-engineer-gainsight-cmxjmfiqb0miojig18snoi2yb?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Gainsight | MEX - Remote | 11 Dec |
 | [Staff Blockchain Security Engineer](https://applyremote.co/jobs/staff-blockchain-security-engineer-coinbase-cmxigxu7l0ckfjig1862g8lg6?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Coinbase | USA | 10 Dec |
 | [Senior Security Engineer I - CIAM](https://applyremote.co/jobs/senior-security-engineer-i-ciam-aledade-cmxj1n1x40j9sjig1c38j0zwf?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Aledade | Washington DC | 10 Dec |
 | [Staff Infrastructure Engineer](https://applyremote.co/jobs/staff-infrastructure-engineer-livekit-cmxj4uz3c0k5wjig1hsdyivzt?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Livekit | North America | 10 Dec |
-| [Senior Cloud Data Infrastructure Engineer (US Remote)](https://applyremote.co/jobs/senior-cloud-data-infrastructure-engineer-us-remote-clickhouse-cmxiav05s0au0jig1svqvz4s2?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | ClickHouse | United States | 10 Dec |
-| [Kubernetes Platform Admin/Engineer](https://applyremote.co/jobs/kubernetes-platform-admin-engineer-m9-solutions-cmxmnbwq0069si8g1m7kfkfvb?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | M9 Solutions | Public Trust clearance required | 10 Dec |
-| [Staff Network Security Engineer](https://applyremote.co/jobs/staff-network-security-engineer-nbcuniversal-cmxm4gv470181i8g1w05g3yr7?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | NBCUniversal | New York, NEW YORK, United States | 10 Dec |
-| [Senior Software Engineer, Kubernetes Platform (MKE / k0rdent)](https://applyremote.co/jobs/senior-software-engineer-kubernetes-platform-mke-k0rdent-mirantis-cmxihqvae0cnajig1zb4nzr45?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Mirantis | Poznań, Greater Poland Voivodeship, Poland | 10 Dec |
-| [\[8SO\] Security Engineer – Identity Security](https://applyremote.co/jobs/8so-security-engineer-identity-security-software-mind-cmxhsfkas07ehjig1y92usb29?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Software Mind | Buenos Aires, Buenos Aires, Argentina | 10 Dec |
-| [Senior Platform / Infrastructure Engineer](https://applyremote.co/jobs/senior-platform-infrastructure-engineer-firstwork-cmwjpjzih02dgwh8f70x9uz56?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | FirstWork | India | 10 Dec |
 
 ## Mobile
 
@@ -147,18 +145,23 @@ You don't need an account to read a job or apply.
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
+| [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://applyremote.co/jobs/full-stack-engineer-frontend-leaning-elevenai-elevenlabs-cmxnz7fu10jaki8g1t81cny29?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | ElevenLabs | United Kingdom | 14 Dec |
 | [Senior Staff Frontend Design Engineer](https://applyremote.co/jobs/senior-staff-frontend-design-engineer-censys-cmxkoyatm01sj6wg19f8o2pxm?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Censys | Remote US, Canada | 11 Dec |
 | [\#117 - Full-Stack Software Engineer (Python / React)](https://applyremote.co/jobs/117-full-stack-software-engineer-python-react-lifted-an-upwork-company-cmxhkw4ew008xc2g1shtib3jj?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Lifted (an Upwork Company) | Guatemala City, Guatemala Department, Guatemala | 10 Dec |
+| [\#143807 - Senior Full Stack Engineer - Java, React and Python](https://applyremote.co/jobs/143807-senior-full-stack-engineer-java-react-and-python-lifted-an-upwork-company-cmxhkw4ew008yc2g10xndgpvk?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Lifted (an Upwork Company) | Guatemala City, Guatemala Department, Guatemala | 10 Dec |
 | [Senior Frontend Software Engineer \| Fraud Services](https://applyremote.co/jobs/senior-frontend-software-engineer-fraud-services-wellhub-cmxm8bwwg032gi8g1krg25pzg?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Wellhub | Brazil Remote | 10 Dec |
 
 ## Full stack
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
+| [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://applyremote.co/jobs/senior-full-stack-engineer-java-go-media-brazil-truelogic-cmxo47hdu0l7ui8g15l6axfis?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Truelogic | Brazil | 14 Dec |
+| [Senior Full-stack Engineer (Java/Go) - Media (Mexico)](https://applyremote.co/jobs/senior-full-stack-engineer-java-go-media-mexico-truelogic-cmxo47hdu0l7vi8g14z9cumb3?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Truelogic | Mexico City | 14 Dec |
+| [Senior Full-stack Engineer (Java/Go) - Media (Colombia)](https://applyremote.co/jobs/senior-full-stack-engineer-java-go-media-colombia-truelogic-cmxo47hdu0l7ti8g11gwwc2tj?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Truelogic | Bogota | 14 Dec |
+| [Sr. Engineer II - Fullstack, Wisematch](https://applyremote.co/jobs/sr-engineer-ii-fullstack-wisematch-octave-cmxnou9mf0fnhi8g1v95u2htu?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Octave | Virtual Remote | 14 Dec |
 | [Senior Full Stack Engineer](https://applyremote.co/jobs/senior-full-stack-engineer-zeta-global-cmxkhg7dz016k6wg1tpoi1m5c?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Zeta Global | United States | 11 Dec |
 | [Lead Full Stack Engineer](https://applyremote.co/jobs/lead-full-stack-engineer-zeta-global-cmxkhg7dy016g6wg1ycr4vloy?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Zeta Global | United States | 11 Dec |
 | [Staff Full Stack Engineer, Engineering Lead](https://applyremote.co/jobs/staff-full-stack-engineer-engineering-lead-copilotiq-cmxm5tsgr01mqi8g1dxpzx03g?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | CopilotIQ | Not stated | 11 Dec |
-| [Senior Full-Stack Engineer (Ruby/JS)](https://applyremote.co/jobs/senior-full-stack-engineer-ruby-js-jobgether-cmxk8jp3v007i6wg1p2sw3tss?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jobgether | Netherlands | 11 Dec |
 | [Fullstack Developer – Taplio & TweetHunter](https://applyremote.co/jobs/fullstack-developer-taplio-tweethunter-lemlist-cmwbc1sz504gy1hc5ck5kf0pr?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Lemlist | France | 11 Dec |
 | [Senior Full-Stack Engineer](https://applyremote.co/jobs/senior-full-stack-engineer-solvd-cmxmdonof04qdi8g1xm0m0g99?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Solvd | Argentina | 11 Dec |
 | [Sr. Full Stack Engineer](https://applyremote.co/jobs/sr-full-stack-engineer-capital-technology-group-cmxm5tsgr01lui8g13laodlqu?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Capital Technology Group | Remote US | 10 Dec |
@@ -171,9 +174,9 @@ You don't need an account to read a job or apply.
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
-| [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)](https://applyremote.co/jobs/senior-back-end-engineer-net-azure-creative-media-social-mexico-truelogic-cmwyl1odd00wycng16wwj7myj?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Truelogic | Mexico City | 11 Dec |
-| [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)](https://applyremote.co/jobs/senior-back-end-engineer-net-azure-creative-media-social-brazil-truelogic-cmwyl1odd00wrcng10iv16gv8?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Truelogic | São Paulo | 11 Dec |
-| [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Colombia)](https://applyremote.co/jobs/senior-back-end-engineer-net-azure-creative-media-social-colombia-truelogic-cmwyl1odd00wscng1bopc1t7l?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Truelogic | Bogota | 11 Dec |
+| [Safety Engineer (Backend Leaning)](https://applyremote.co/jobs/safety-engineer-backend-leaning-elevenlabs-cmxnz7fu10jaji8g1czawdr9d?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | ElevenLabs | United Kingdom | 14 Dec |
+| [\[ISO\] Senior Test Automation Engineer (.NET / C\#, Playwright)](https://applyremote.co/jobs/iso-senior-test-automation-engineer-net-c-playwright-software-mind-cmxnxg5yw0j2ei8g1lj3948fz?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Software Mind | Kraków, Lesser Poland Voivodeship, Poland | 14 Dec |
+| [\[Job - 33039\] Developer .NET Master, Brazil](https://applyremote.co/jobs/job-33039-developer-net-master-brazil-ci-t-cmxn5j90o0ddci8g1g8xwzdcs?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | CI&T | Brazil | 14 Dec |
 | [Java Developer](https://applyremote.co/jobs/java-developer-playtech-cmxm4gv48018ui8g16f8uuq48?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Playtech | Kyiv, Ukraine | 11 Dec |
 | [Senior Backend Engineer, GitLab Orbit](https://applyremote.co/jobs/senior-backend-engineer-gitlab-orbit-gitlab-cmxigxu7l0ckmjig182lz02ar?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | GitLab | United Kingdom | 11 Dec |
 | [Senior Backend Engineer](https://applyremote.co/jobs/senior-backend-engineer-jeeves-cmxjeikiq0l8vjig1bps8847f?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Jeeves | India | 10 Dec |
@@ -183,15 +186,17 @@ You don't need an account to read a job or apply.
 | [Senior Engineer, Backend](https://applyremote.co/jobs/senior-engineer-backend-launch-potato-cmxmnbwpy068ki8g13zto639r?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Launch Potato | Panama City, Panama remote | 10 Dec |
 | [Backend Engineer - Decision Intelligence](https://applyremote.co/jobs/backend-engineer-decision-intelligence-pleo-cmxh9chgi0mcoyxg1ryqx6wx4?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Pleo | United Kingdom | 10 Dec |
 | [Senior Backend Engineer](https://applyremote.co/jobs/senior-backend-engineer-newtonx-cmxm8ok58039zi8g1v8dou9gz?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | NewtonX | Not stated | 9 Dec |
-| [Senior Software Engineer, Backend](https://applyremote.co/jobs/senior-software-engineer-backend-flex-cmxi5uqe709hsjig180vvraaz?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Flex | USA | 9 Dec |
-| [Senior Backend Engineer (m/f/d) - English speaking](https://applyremote.co/jobs/senior-backend-engineer-m-f-d-english-speaking-voize-cmxh9chgi0mcmyxg12jaspuc7?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Voize | Berlin | 9 Dec |
-| [Staff Backend Engineer (PHP)](https://applyremote.co/jobs/staff-backend-engineer-php-apryse-cmxhutffl07tmjig1d23k7k10?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Apryse | Germany | 9 Dec |
-| [Sr./Staff Backend Engineer - Java (India)](https://applyremote.co/jobs/sr-staff-backend-engineer-java-india-oscilar-cmxi5uqe809iljig1q67ttml3?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Oscilar | Remote - India | 9 Dec |
 
 ## Software engineering
 
 | Role | Company | Location | Posted |
 | --- | --- | --- | --- |
+| [CNC Programmer](https://applyremote.co/jobs/cnc-programmer-re-build-cmxo6cm9x0lboi8g1y85frrya?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | RE:BUILD | United States | 15 Dec |
+| [Senior Software Engineer, Inference Project](https://applyremote.co/jobs/senior-software-engineer-inference-project-kong-cmxo1p75w0jmni8g1us9meg1o?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Kong | San Francisco, California, United States | 14 Dec |
+| [Staff Software Engineer](https://applyremote.co/jobs/staff-software-engineer-posh-cmxnrp2kq0hc2i8g14dtpbiwl?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Posh | US Remote | 14 Dec |
+| [Lead Software Engineer](https://applyremote.co/jobs/lead-software-engineer-sgs-cmxnxg5yv0j21i8g1qir03mvd?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | SGS | Sofia, Sofia City Province, Bulgaria | 14 Dec |
+| [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://applyremote.co/jobs/software-engineer-platform-team-c-on-linux-fully-remote-arista-networks-cmxo9zl7a0ln9i8g1wc4uf54j?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Arista Networks | Athens, Greece | 14 Dec |
+| [Staff Software Engineering Manager (SDE IV)](https://applyremote.co/jobs/staff-software-engineering-manager-sde-iv-true-talent-solutions-partners-cmxmxp2ni0cidi8g1f0zscpqf?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | True Talent Solutions Partners | Not stated | 13 Dec |
 | [Software Engineer, Distributed Systems (Core)](https://applyremote.co/jobs/software-engineer-distributed-systems-core-true-talent-solutions-partners-cmxlfqnt404ld6wg16h2c310o?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | True Talent Solutions Partners | Not stated | 13 Dec |
 | [Software Developer - REMOTE](https://applyremote.co/jobs/software-developer-remote-elitebrain-cmxl2kcqv03kv6wg12wr4t26v?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | ELITEBRAIN | Pembroke Pines, FL, United States | 12 Dec |
 | [Software Engineer (L2)](https://applyremote.co/jobs/software-engineer-l2-twilio-cmxl3yhw603mm6wg1fbuk4ipy?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Twilio | US | 12 Dec |
@@ -201,6 +206,7 @@ You don't need an account to read a job or apply.
 | [Intern - Software Engineer, Agent Platform](https://applyremote.co/jobs/intern-software-engineer-agent-platform-rescale-cmxjtvlyb0n5wjig1mz0po0pm?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Rescale | Remote (United States) | 11 Dec |
 | [Senior Software Engineer - AgentPass](https://applyremote.co/jobs/senior-software-engineer-agentpass-hypr-cmxjdfw3s0l1bjig1k1obxgvh?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | HYPR | Remote US | 11 Dec |
 | [Staff Software Engineer (Developer Experience)](https://applyremote.co/jobs/staff-software-engineer-developer-experience-amplitude-cmxjjxi5i0m6djig1q9sp8amb?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Amplitude | Remote-NAMER | 11 Dec |
+| [Software Engineer](https://applyremote.co/jobs/software-engineer-delivery-hero-cmxn601k80deii8g1zacsk8ne?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Delivery Hero | Athens, Greece | 11 Dec |
 | [Senior/ Staff Software Engineer- Endpoint Inspector](https://applyremote.co/jobs/senior-staff-software-engineer-endpoint-inspector-cyberhaven-cmxj2cznp0jbijig192v2q8y2?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Cyberhaven | Bangalore | 11 Dec |
 | [Senior Software Engineer](https://applyremote.co/jobs/senior-software-engineer-earnin-cmxjaxzov0kr9jig1q2sedlq9?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | EarnIn | Mexico | 11 Dec |
 | [Software Engineer II, SDK (Language Runtime)](https://applyremote.co/jobs/software-engineer-ii-sdk-language-runtime-temporal-cmxiav05s0au7jig1vh78jg2w?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Temporal | United States (Remote) | 10 Dec |
@@ -215,12 +221,6 @@ You don't need an account to read a job or apply.
 | [Principal Software Engineer](https://applyremote.co/jobs/principal-software-engineer-nielseniq-cmxhnddks009svhg1i5pzxot0?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | NielsenIQ | Toronto, ON, Canada | 10 Dec |
 | [Staff Software Engineer](https://applyremote.co/jobs/staff-software-engineer-bjak-cmxlyonm400fqm7g1x40io1g4?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | BJAK | Germany | 10 Dec |
 | [Lead Software Engineer](https://applyremote.co/jobs/lead-software-engineer-bjak-cmxlyonmc00kwm7g1bp75961p?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | BJAK | Vietnam | 10 Dec |
-| [Principal Software Engineer](https://applyremote.co/jobs/principal-software-engineer-bjak-cmxlyonmc00lym7g1bsh1krb9?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | BJAK | Sydney, Australia | 10 Dec |
-| [Senior Software Engineer II](https://applyremote.co/jobs/senior-software-engineer-ii-bestow-cmxlyonjx005om7g13pe8zbnz?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Bestow | US | 9 Dec |
-| [Sr. Software Engineer - Patient Experience](https://applyremote.co/jobs/sr-software-engineer-patient-experience-rula-cmxh6uamj0m0dyxg1tcxoo3mg?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Rula | Remote - United States | 9 Dec |
-| [Staff Software Engineer](https://applyremote.co/jobs/staff-software-engineer-rula-cmxh6uamj0m0eyxg1lphguq9t?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Rula | Remote - United States | 9 Dec |
-| [Software Engineer – Numerical Solvers & High-Performance Computing](https://applyremote.co/jobs/software-engineer-numerical-solvers-high-performance-computing-vinci-cmxh0g65e0lbhyxg14bfjr35l?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | Vinci | Remote \| USA | 9 Dec |
-| [Senior Software Engineer](https://applyremote.co/jobs/senior-software-engineer-zoominfo-technologies-cmxhcxk4i0025wzg1dw3no82f?utm_source=github&utm_medium=readme&utm_campaign=remote-software-developer-jobs) | ZoomInfo Technologies | Not stated | 9 Dec |
 
 ## Notes
 
